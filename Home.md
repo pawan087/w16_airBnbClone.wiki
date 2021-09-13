@@ -1,8 +1,6 @@
-Welcome to the w16_airBnbClone wiki!
+Welcome to the airBnbClone wiki!
 
-Welcome to the Flo-OverFlow wiki!
-
-Flo-Overflow, a Slack Overflow clone, is an application that allows users to publicly ask questions in text that can be viewed, answered and liked by other users.
+airBnbClone, an Airbnb clone, is an application that allows users (travelers) to book spots (accommodations) anywhere around the world.
 
 ## [[Feature-List|https://github.com/Xalyume/floOverFlowGP1/wiki/MVP-Feature-List]]
 List of features needed for the minimum viable product, MVP
