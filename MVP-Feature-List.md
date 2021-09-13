@@ -1,5 +1,5 @@
 # MVP List
-Flo Overflow, a Stack Overflow clone, is a website where users can ask questions related to music and can respond to other users' questions.
+airBnBClone, Airbnb clone, is a website where users can book accommodations around the world.
 
 ## New account creation, login, and guest/demo login
 * Users can sign up, log in, and log out.
