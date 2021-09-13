@@ -11,7 +11,7 @@ List of user stories for each feature and their respective acceptance criteria
 ## [[Database Schema|https://github.com/Xalyume/floOverFlowGP1/wiki/Database-Schema]]
 Schema of the PostgresQL database
 
-## [[API Documentation|https://github.com/Xalyume/floOverFlowGP1/wiki/API-Documentation]]
+## [[API Documentation|https://github.com/pawan087/w16_airBnbClone/wiki#api-documentation]]
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 ## [[Frontend Routes|https://github.com/Xalyume/floOverFlowGP1/wiki/Frontend-Routes]]
