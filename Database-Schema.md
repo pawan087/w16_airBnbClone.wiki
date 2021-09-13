@@ -1,1 +1,1 @@
-![](https://github.com/Xalyume/floOverFlowGP1/blob/main/assets/flow-overflow-schema-v4_final.png)
+![](https://github.com/pawan087/w16_airBnbClone/blob/main/backend/assets/airBnbClone-schema.PNG)
