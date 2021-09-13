@@ -5,7 +5,7 @@ airBnbClone, an Airbnb clone, is an application that allows users (travelers) to
 ## [[Feature-List|https://github.com/pawan087/w16_airBnbClone/wiki/MVP-Feature-List]]
 List of features needed for the minimum viable product, MVP
 
-## [[User Stories|https://github.com/pawan087/w16_airBnbClone/wiki/User-Stories#flo-questions]]
+## [[User Stories|https://github.com/pawan087/w16_airBnbClone/wiki/User-Stories]]
 List of user stories for each feature and their respective acceptance criteria
 
 ## [[Database Schema|https://github.com/pawan087/w16_airBnbClone/wiki/Database-Schema]]
