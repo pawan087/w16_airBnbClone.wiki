@@ -2,7 +2,7 @@ Welcome to the airBnbClone wiki!
 
 airBnbClone, an Airbnb clone, is an application that allows users (travelers) to book spots (accommodations) anywhere around the world.
 
-## [[Feature-List|https://github.com/Xalyume/floOverFlowGP1/wiki/MVP-Feature-List]]
+## [[Feature-List|https://github.com/pawan087/w16_airBnbClone/wiki/MVP-Feature-List]]
 List of features needed for the minimum viable product, MVP
 
 ## [[User Stories|https://github.com/Xalyume/floOverFlowGP1/wiki/User-Stories]]
