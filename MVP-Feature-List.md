@@ -8,15 +8,6 @@ airBnBClone, Airbnb clone, is a website where users can book accommodations arou
 * Logged in users are directed to main/splash page where they can search for bookings based off their criteria
 * Logged out users are directed to the main/splash page, login/sign-up, and search bar 
 
-## A production README file for your GitHub repository containing
-* Brief explanation of what the app is and does
-* Link to live site
-* Link to wiki docs
-* Discussion of technologies used
-* Discussion of two features that show off the team’s technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
-
 ## Hosting on Heroku
 
 ## Make an accommodation (CRUD)
