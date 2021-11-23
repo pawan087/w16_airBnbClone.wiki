@@ -8,8 +8,6 @@ airBnBClone, Airbnb clone, is a website where users can book accommodations arou
 * Logged in users are directed to main/splash page where they can search for bookings based off their criteria
 * Logged out users are directed to the main/splash page, login/sign-up, and search bar 
 
-## Hosting on Heroku
-
 ## Make an accommodation (CRUD)
 * Button to direct user to a bookings page 
 * If user is not logged in, buttons should not work; redirect to log in
