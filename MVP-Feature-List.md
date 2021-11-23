@@ -11,10 +11,6 @@ airBnBClone, Airbnb clone, is a website where users can book accommodations arou
 ## Make an accommodation (CRUD)
 * Button to direct user to a bookings page 
 * If user is not logged in, buttons should not work; redirect to log in
-* User can only click book once (validator) (query under database - if they already did it, do not allow)
-* If a button has been clicked (already booked by user), there should be color indication.
-* Pressing the button again will undo it (cancel booking)
-* Pressing the opposite button will undo the previous button
 * User without an account does not have access
 
 ## Leave a review (CRUD)
@@ -26,7 +22,7 @@ airBnBClone, Airbnb clone, is a website where users can book accommodations arou
 * Upon submitting, user is redirected to a page with all available spots
 
 ## Bonuses
-* Mapping (google maps, etc.)
+* Mapping
 * Bonus: User being able to add a new spot
 * Bonus: User being able to edit an owned spot
 * Bonus: User being able to edit a review
